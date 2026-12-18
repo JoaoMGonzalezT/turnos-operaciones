@@ -23,7 +23,7 @@ const PLAN = {
       desfase: 0,
       miembros: [
         { nombre: "Elizabet Ortiz", centro: "A" },
-        { nombre: "David Vidal", centro: "L" },
+        { nombre: "Adrián Pereiro", centro: "L" },
       ],
     },
     {
@@ -39,7 +39,7 @@ const PLAN = {
       desfase: 14,
       miembros: [
         { nombre: "Yeray Rio Mira", centro: "A" },
-        { nombre: "Rafael", centro: "L" },
+        { nombre: "Elizabet Ortiz", centro: "L" },
       ],
     },
     {
@@ -137,6 +137,12 @@ const PLAN = {
       desde: "2026-10-13",
       hasta: "2026-10-25",
       centro: "A",
+    },
+  {
+      operador: "Adrián Pereiro",
+      desde: "2026-01-01",
+      hasta: "2026-12-12",
+      turno: "N/A",
     },
   ],
 };
