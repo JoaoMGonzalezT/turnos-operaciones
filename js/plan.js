@@ -22,7 +22,7 @@ const PLAN = {
       nombre: "Equipo 1",
       desfase: 0,
       miembros: [
-        { nombre: "Elizabet Ortiz", centro: "A" },
+        { nombre: "David Vidal", centro: "A" },
         { nombre: "Adrián Pereiro", centro: "L" },
       ],
     },
@@ -38,8 +38,8 @@ const PLAN = {
       nombre: "Equipo 3",
       desfase: 14,
       miembros: [
-        { nombre: "Yeray Rio Mira", centro: "L" },
-        { nombre: "Elizabet Ortiz", centro: "A" },
+        { nombre: "Yeray Rio Mira", centro: "A" },
+        { nombre: "Elizabet Ortiz", centro: "L" },
       ],
     },
     {
